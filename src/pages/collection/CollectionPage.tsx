@@ -1,0 +1,5 @@
+function CollectionPage() {
+  return <h1>CollectionPage</h1>;
+}
+
+export default CollectionPage;
