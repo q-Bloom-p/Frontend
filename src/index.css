@@ -1,1 +1,30 @@
 @import 'tailwindcss';
+
+@theme {
+  /* Background */
+  --color-background-0: #fff;
+  --color-background-100: #fff8ed; /* 기본 배경 */
+  --color-background-200: #f3e6cf;
+  --color-background-300: #efe8dc;
+  --color-background-400: #e9e5e0;
+  --color-background-500: #d8cdbb;
+  --color-background-600: #cdbfa9;
+  --color-background-700: #5b4636; /* 투명도와 함께 사용: /70, /50 */
+
+  /* Accent */
+  --color-accent-100: #82b975;
+
+  /* Border */
+  --color-border-100: #ebe4d6;
+  --color-border-200: #d9c7a8;
+  --color-border-300: #b9a384;
+
+  /* Notification */
+  --color-notification-100: #ffe08a;
+  --color-notification-error: #eb656c;
+
+  /* Text */
+  --color-text-0: #fff;
+  --color-text-100: #9a8570; /* 보조 텍스트 */
+  --color-text-200: #5b4636; /* 기본 텍스트 */
+}
