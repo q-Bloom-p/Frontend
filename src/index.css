@@ -5,14 +5,14 @@
   --font-sans: 'Pretendard Variable', pretendard, system-ui, sans-serif;
 
   /* Background */
-  --color-background-0: #fff;
+  --color-background-0: #fff; /* 투명도와 함께 사용: /90 */
   --color-background-100: #fff8ed; /* 기본 배경 */
   --color-background-200: #f3e6cf;
   --color-background-300: #efe8dc;
   --color-background-400: #e9e5e0;
   --color-background-500: #d8cdbb;
   --color-background-600: #cdbfa9;
-  --color-background-700: #5b4636; /* 투명도와 함께 사용: /70, /50 */
+  --color-background-700: #5b4636; /* 투명도와 함께 사용: /90, /70, /50 */
 
   /* Accent */
   --color-accent-100: #82b975;
